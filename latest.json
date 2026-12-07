@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.5",
+    "version":  "2.0.6",
     "url":  "https://github.com/Rafale-78/vortex-control/releases/latest",
-    "installer":  "https://github.com/Rafale-78/vortex-control/releases/download/v2.0.5/VORTEX-Control-Setup-2.0.5.exe",
-    "sha256":  "448b1e655573e8e312e4f25c90c4c6984f208a5897fdf1a7830f42f175602661",
-    "signature":  "rJNI5P/+KsNMeEk2CHDlkiNKJkrfaAKN0jHNfc+PttX5cyu7EcmyqHc5KawjYMzTtV4twGkZKOslz5cJIUtySA==",
+    "installer":  "https://github.com/Rafale-78/vortex-control/releases/download/v2.0.6/VORTEX-Control-Setup-2.0.6.exe",
+    "sha256":  "f36af0c904b16f23ecd795c8e1709b3dcba8f544669a9e507dc633b0bc68e2c0",
+    "signature":  "iLUzqXK+LlJVSkUyBTU+7ij3N5Om9jkDFFY4WjgEuDhPTNkl9MeHibw360UIk83PffGf6jEryYSqu4SgrZXE0Q==",
     "notes":  ""
 }
